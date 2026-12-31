@@ -6,6 +6,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Scale Overlay">
 <title>Scale Overlay</title>
+<link rel="apple-touch-icon" sizes="180x180" href="./scale-overlay-icon.png">
+<link rel="icon" type="image/png" sizes="180x180" href="./scale-overlay-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ── Reset & Tokens ──────────────────────────────────────────────── */
@@ -900,6 +902,9 @@ body.rtl .hex-row { flex-direction: row-reverse; }
 }
 .lang-btn:hover { border-color: var(--border2); background: var(--border); }
 .lang-btn.active { border-color: var(--s2); color: var(--s2); }
+.brand::before {content:"";display:inline-block;width:34px;height:34px;vertical-align:middle;background:url("./scale-overlay-icon.png") center/cover;border-radius:8px;margin-inline-end:7px}
+@media(max-width:440px){#topbar{padding-inline:8px;gap:5px}.topbar-right{gap:4px}.brand{font-size:15px}}
+@media(max-width:380px){.brand{font-size:0}.brand::before{margin:0}}
 </style>
 </head>
 <body>
